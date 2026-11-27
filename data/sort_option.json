@@ -1,0 +1,6 @@
+[
+  { "method": "Name (A to Z)", "expect": "Sauce Labs Backpack" },
+  { "method": "Name (Z to A)", "expect": "Test.allTheThings() T-Shirt (Red)" },
+  { "method": "Price (low to high)", "expect": "Sauce Labs Onesie" },
+  { "method": "Price (high to low)", "expect": "Sauce Labs Fleece Jacket" }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expect": "inventory.html"
+  },
+  {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "expect": "inventory.html"
+  },
+  {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "expect": "inventory.html"
+  },
+  {
+    "username": "error_user",
+    "password": "secret_sauce",
+    "expect": "inventory.html"
+  },
+  {
+    "username": "visual_user",
+    "password": "secret_sauce",
+    "expect": "inventory.html"
+  }
+]
