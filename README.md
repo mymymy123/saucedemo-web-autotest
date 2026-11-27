@@ -2,16 +2,19 @@
 
 ## 📖 项目简介
 
-本项目是基于 Python + Selenium + Pytest 搭建的 Web UI 自动化测试框架。选择 Sauce Demo（Swag Labs）作为被测系统，涵盖了用户登录、商品浏览、购物车管理、订单结算等完整电商业务流程。项目采用 **POM (Page Object Model)** 设计模式，实现了数据驱动和测试报告的生成，适合作为自动化测试学习与实战落地的参考。
+本项目是基于 Python + Selenium + Pytest 搭建的 Web UI 自动化测试框架。选择 Sauce Demo（Swag Labs）作为被测系统，涵盖了用户登录、商品浏览、购物车管理、订单结算等完整电商业务流程。
+项目采用 **POM (Page Object Model)** 设计模式，实现了数据驱动和测试报告的生成，适合作为自动化测试学习与实战落地的参考。
 
 ## 🛠️ 技术栈
 
-- **编程语言**：Python
-- **自动化工具**：Selenium
-- **测试框架**：Pytest
-- **设计模式**：POM (页面对象模型)
-- **报告生成**：Allure Report
-- **其他**：JSON (数据驱动)、Logging (日志记录)
+| 类别 | 技术 |
+| :--- | :--- |
+| **编程语言** | Python |
+| **自动化工具** | Selenium |
+| **测试框架** | Pytest |
+| **设计模式** | POM (页面对象模型) |
+| **报告生成** | Allure Report |
+| **其他** | JSON (数据驱动)、Logging (日志记录) |
 
 ## 📁 目录结构
 
